@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .p-button.primary {
+    @apply !bg-primary-500 !border-primary-500 !text-white hover:!bg-primary-500/80 hover:!border-primary-500/80;
+  }
+}
